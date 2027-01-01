@@ -6,7 +6,7 @@ import android.content.Context
 import io.flutter.embedding.engine.plugins.FlutterPlugin
 import io.flutter.plugin.common.MethodChannel
 
-class ClipboardBgPlugin : FlutterPlugin {
+class FlutterClipboardBgPlugin : FlutterPlugin {
     private var channel: MethodChannel? = null
 
     override fun onAttachedToEngine(binding: FlutterPlugin.FlutterPluginBinding) {
