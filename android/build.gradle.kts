@@ -1,4 +1,4 @@
-group = "com.trueotp.flutter_clipboard_bg"
+group = "com.antoniosousadev.flutter_clipboard_bg"
 version = "1.0-SNAPSHOT"
 
 buildscript {
@@ -26,7 +26,7 @@ plugins {
 }
 
 android {
-    namespace = "com.trueotp.flutter_clipboard_bg"
+    namespace = "com.antoniosousadev.flutter_clipboard_bg"
 
     compileSdk = 36
 

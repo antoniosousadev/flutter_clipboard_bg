@@ -2,7 +2,7 @@
 // See also: https://pub.dev/packages/pigeon
 @file:Suppress("UNCHECKED_CAST", "ArrayInDataClass")
 
-package com.trueotp.flutter_clipboard_bg
+package com.antoniosousadev.flutter_clipboard_bg
 
 import android.util.Log
 import io.flutter.plugin.common.BasicMessageChannel

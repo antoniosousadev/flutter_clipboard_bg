@@ -15,8 +15,8 @@ import 'package:pigeon/pigeon.dart';
     dartPackageName: 'flutter_clipboard_bg',
     dartOut: 'lib/src/messages.g.dart',
     kotlinOut:
-        'android/src/main/kotlin/com/trueotp/flutter_clipboard_bg/Messages.g.kt',
-    kotlinOptions: KotlinOptions(package: 'com.trueotp.flutter_clipboard_bg'),
+        'android/src/main/kotlin/com/antoniosousadev/flutter_clipboard_bg/Messages.g.kt',
+    kotlinOptions: KotlinOptions(package: 'com.antoniosousadev.flutter_clipboard_bg'),
   ),
 )
 @HostApi()

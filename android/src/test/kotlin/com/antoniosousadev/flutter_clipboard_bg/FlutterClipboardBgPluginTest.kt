@@ -1,4 +1,4 @@
-package com.trueotp.flutter_clipboard_bg
+package com.antoniosousadev.flutter_clipboard_bg
 
 import kotlin.test.Test
 import kotlin.test.assertEquals

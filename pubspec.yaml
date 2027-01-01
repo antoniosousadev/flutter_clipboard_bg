@@ -37,7 +37,7 @@ flutter:
   plugin:
     platforms:
       android:
-        package: com.trueotp.flutter_clipboard_bg
+        package: com.antoniosousadev.flutter_clipboard_bg
         pluginClass: FlutterClipboardBgPlugin
 
   # To add assets to your plugin package, add an assets section, like this:
